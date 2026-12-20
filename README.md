@@ -1,12 +1,14 @@
 # NÉROLI — Цветочная мастерская
 
+> **Живое демо на Vercel:** **[https://neroli-flower.vercel.app](https://neroli-flower.vercel.app)**
+
 Флагманский e-commerce шоукейс для бутика авторской флористики в мягкой пастельно-бархатной эстетике. Собрано на **React 19, TypeScript, Tailwind CSS v4 и GSAP ScrollTrigger**, с единой студийной фотосессией и вырезкой живых букетов.
 
-## Демо сайта
+## Видео-обзор сайта
 
 [![Смотреть полное HD-видео шоукейса NÉROLI](demo/neroli-preview.gif)](demo/neroli-showcase.mp4)
 
-> **[Смотреть полную версию видео в HD (1280×800, 30fps · MP4)](demo/neroli-showcase.mp4)**
+> **[Смотреть полную версию видео в HD (1280×800, 30fps · MP4)](demo/neroli-showcase.mp4)** · **[Открыть живой сайт ↗](https://neroli-flower.vercel.app)**
 
 ---
 
